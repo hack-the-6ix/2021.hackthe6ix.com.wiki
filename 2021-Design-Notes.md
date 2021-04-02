@@ -56,6 +56,12 @@ https://www.figma.com/file/JuglPkGI7p5QKcdBCj4hPR/Design-Handoff?node-id=0%3A1
  
   - Having blue area wrapped in a parent, have it change depending on scroll percentage?
 
+![image](https://user-images.githubusercontent.com/23289083/113459552-e5f79780-93e3-11eb-8f2e-f3aa5a7cb967.png)
+![image](https://user-images.githubusercontent.com/23289083/113459572-f14ac300-93e3-11eb-99e0-a9e4fd5fb8f3.png)
+![image](https://user-images.githubusercontent.com/23289083/113459593-00317580-93e4-11eb-97e1-b20792883153.png)
+
 ### The line
 
  - Have two refs as anchors, then generate line from there? (seems like the most "responsive friendly")
+
+![image](https://user-images.githubusercontent.com/23289083/113459635-13dcdc00-93e4-11eb-8820-257d701e8df5.png)
