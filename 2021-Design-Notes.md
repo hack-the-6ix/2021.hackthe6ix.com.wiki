@@ -30,6 +30,7 @@ https://www.figma.com/file/JuglPkGI7p5QKcdBCj4hPR/Design-Handoff?node-id=0%3A1
 ### Custom Theme toggle
  - It is what it is
  - Only background and text in certain areas
+ - Add css flags to enable the toggle
 
 ### Courisel
  - Create a mixin for generic?
