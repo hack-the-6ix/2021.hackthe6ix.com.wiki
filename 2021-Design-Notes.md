@@ -19,7 +19,7 @@ https://www.figma.com/file/JuglPkGI7p5QKcdBCj4hPR/Design-Handoff?node-id=0%3A1
   - Two sizes
    
 ![image](https://user-images.githubusercontent.com/23289083/113457836-d7f34800-93de-11eb-8c15-8e6894fef702.png)
-![image](https://user-images.githubusercontent.com/23289083/113457848-de81bf80-93de-11eb-9c31-25aa5113f4b7.png)
+![image](https://user-images.githubusercontent.com/23289083/113459533-d37d5e00-93e3-11eb-9b5e-43e7718cad7d.png)
 
  - Takes background color,
  - Can have a heading which is absolutely centered (css grid is the best approach from my experience)
