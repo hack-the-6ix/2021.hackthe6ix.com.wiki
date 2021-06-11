@@ -12,6 +12,11 @@
 #### About us Popup
 ![](https://lh6.googleusercontent.com/ZyWnJvmKzuwKAORNKjLfZGtPUvJxtai7R3UZkBdx6il2xdQ9TI20Qhm4uqwkF-BGriKquFXBpUfycvTW3QUSshQ2mmj0iVn3FpC7Aoz11Mess6GEWFn-L3Im-bhY2u4qSEa0JYM3)
 
+### Inputs
+![](https://lh5.googleusercontent.com/G4cROXEbqsXLYF54LZRyyYsbXPmrpIXmbuCBy97-7O_l7vwssZSqPC4mlmvN0kYCjaImToDEj4dOJKuvZL2ADvjen2PUZsgGyq-mz6qN7QPloTN3AcqPaoLd9-chG0peh5utGYbb)
+
+![](https://lh6.googleusercontent.com/C818dGYMN8-8WCEQ2dUbaFVkyGA8TdZgGwZYz__2LNB6P7plq_a9Fle6qept5BTpjZP44orMfwYtriTWzyWYHbiFWQs3nLm4o8fBZ8Y)
+
 ### Dropdown
 ![](https://lh6.googleusercontent.com/FkFrwz28EBwv3EgwgwCrdSfsedX52ITSvyCvXsBf6ma_9iW2xT3nd7AAHsqIn18rgFefrXTCaBKhBpn3p52_53XGUvUI7MhiWQGk9rk)
 
