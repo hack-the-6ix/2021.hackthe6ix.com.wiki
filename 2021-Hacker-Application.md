@@ -17,6 +17,8 @@
 
 ![](https://lh6.googleusercontent.com/C818dGYMN8-8WCEQ2dUbaFVkyGA8TdZgGwZYz__2LNB6P7plq_a9Fle6qept5BTpjZP44orMfwYtriTWzyWYHbiFWQs3nLm4o8fBZ8Y)
 
+- https://v3.vuejs.org/guide/forms.html#text
+
 ### Dropdown
 ![](https://lh6.googleusercontent.com/FkFrwz28EBwv3EgwgwCrdSfsedX52ITSvyCvXsBf6ma_9iW2xT3nd7AAHsqIn18rgFefrXTCaBKhBpn3p52_53XGUvUI7MhiWQGk9rk)
 
@@ -27,8 +29,12 @@
 ### Checkbox
 ![](https://lh3.googleusercontent.com/JfOpWbE2b4QO7_aMu1f-5oEaEYo_7OdNYodB0DVft66VouDDk1jhzFUivEKqtd5A20GmrN5AcGyPU3pzc6QQr9c_Ibay_cNUcK8nNK_2)
 
+- https://v3.vuejs.org/guide/forms.html#checkbox
+
 ## Layout
 
 ### Tabbing/Sections
 ![](https://lh4.googleusercontent.com/kAYztHedO41jGqB66Mj2wQMSyciMFXLdj4IGF5eprN35a6izAYW2Go4gGT5Z2u3pHnbFnMbQmJonQ56VJOwHX1mreptekVajv-eHviAg)
+
+- https://learnvue.co/2019/12/building-reusable-components-in-vuejs-tabs/
 
